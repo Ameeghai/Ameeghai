@@ -1,77 +1,78 @@
-
-![Profile views](https://komarev.com/ghpvc/?username=Ameeghai&color=blue)
-![IIT Jodhpur](https://img.shields.io/badge/IIT%20Jodhpur-Physics-yellow?style=for-the-badge&logo=ionic&logoColor=black)
-![Quantum Enthusiast](https://img.shields.io/badge/Quantum-Enthusiast-purple?style=for-the-badge&logo=quantconnect&logoColor=white)
-![Research Intern](https://img.shields.io/badge/Research--Intern-Aspirant-blue?style=for-the-badge&logo=academia&logoColor=white)
-![Certified](https://img.shields.io/badge/Certified-CDAC--IITR%20%7C%20Womanium--WISER-green?style=flat-square&logo=verizon&logoColor=white)
-![Exploring the Maybes & What-Ifs](https://img.shields.io/badge/Exploring_the_Maybes_&_What--Ifs-%F0%9F%94%AE%20Quantum_Realm-blueviolet?style=for-the-badge&logo=protonmail&logoColor=white)
-
-
-<h1 align="center">👩‍🔬 Amee Ghai | Physics @ IIT Jodhpur</h1>
 <p align="center">
-  <em>Exploring the quantum world of maybes and what-ifs 🌌</em>
+  <img src="https://komarev.com/ghpvc/?username=Ameeghai&color=blue" alt="Profile views"/>
 </p>
 
+<h1 align="center">👩‍💻 Amee Ghai</h1>
+<p align="center">
+  <b>Data Analyst | Data Scientist | Business Analyst (aspiring)</b><br/>
+  B.S. Physics @ IIT Jodhpur (2023–2027)
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+</p>
 
 ---
 
-### 🧠 About Me
+### 👋 About Me
 
-Hi! I’m a **4rd-year BS Physics student** at [IIT Jodhpur](https://iitj.ac.in/), specializing in **Quantum Technologies**.  
-My academic journey is deeply focused on **quantum computing**, **quantum optics**, and **quantum information theory**.  
-I'm actively expanding my skillset through coursework, research mentorship, and self-driven learning.
+I'm a final-year **BS Physics** student at [IIT Jodhpur](https://iitj.ac.in/) who turns data into **business decisions**.
+My physics training gave me a strong base in maths, modelling and problem solving. I now apply it to **customer analytics, dashboards and machine-learning models**, and I'm looking for **Data Analyst / Data Scientist / Business Analyst** roles.
 
----
-
-### 🎓 Academic Background
-
-- 🏫 **IIT Jodhpur** – B.S. in Physics (2023–2027)  
-- 💡 *Specialization:* Quantum Technologies (starting Semester 6)  
-- 📐 Strong foundation in mathematics, quantum mechanics, and computational physics
+I like questions such as *"Why are customers leaving?"* and *"What should the business do about it?"* more than just building a model.
 
 ---
 
-### 📚 Quantum Coursework & Tools
+### 🛠️ Skills
 
-- 🏅 **Quantum Computing – CDAC & IIT Roorkee** *(May 2025)*  
-- 📖 **Quantum Computing – Womanium & WISER** *(Ongoing: June–July 2025)*  
-- 🧪 Topics: Quantum gates, circuits, decoherence, error correction  
-- 🛠️ Tools: `Python`, `Qiskit`, `Jupyter Notebooks`
-
----
-
-### 🔍 Research Interests
-
-- ⚛️ Quantum Computing (theory + simulation)  
-- 💡 Quantum Optics (light-matter interaction, photon statistics)  
-  
+| Area | Tools |
+|---|---|
+| **Programming & Analysis** | Python, Pandas, NumPy, Matplotlib, SQL |
+| **Machine Learning** | Scikit-learn (classification, model evaluation, feature engineering) |
+| **BI & Reporting** | Power BI, Excel |
+| **Other** | Git/GitHub, C/C++, Jupyter / Google Colab |
+| **Business** | Customer retention, KPI thinking, growth strategy, case analysis |
 
 ---
 
-### 🤝 Open to Research Internships
+### 🚀 Featured Projects
 
-I’m currently looking for **short-term research internships** or assistantships.
+#### 📉 Telco Customer Churn Prediction + Retention Strategy
+Built a machine-learning model to predict which telecom customers are likely to leave, then turned the results into **a retention strategy** for the business.
+- Cleaned and explored the data (Python, Pandas) and engineered features
+- Trained and compared classification models using Scikit-learn
+- Converted model findings into practical retention actions
+- 🔗 [View project](ADD-YOUR-REPO-OR-KAGGLE-LINK-HERE)
+- 🛠️ Python · Pandas · Scikit-learn · Matplotlib
 
-> 📌 I’ve completed a certificate course by **CDAC & IIT Roorkee**, and I’m currently pursuing one by **Womanium & WISER**, which are helping me build a solid theoretical foundation in quantum computing.  
-> I’d be grateful for any opportunity to assist with a **research project**, **literature review**, or **coding/simulation task**.
+<!-- Add your next projects here ONLY when you can explain every step of them:
+#### 🏥 Hospital ER Dashboard (Power BI): wait times, admissions, referrals, What-If staffing scenario
+#### 👥 HR Workforce Analytics (MySQL + Power BI): attrition, tenure, diversity
+#### 💳 Credit Card Fraud Detection
+-->
+
+---
+
+### 🔬 Research & Learning
+
+- Research internship at **IISc** (Python-based numerical modelling and simulation)
+- Certified in Quantum Computing: **CDAC & IIT Roorkee** and **Womanium & WISER**
+- Coursework: Machine Learning, Data Structures & Algorithms, Big Data Management
+
+---
+
+### 🎯 What I'm Looking For
+
+Entry-level **Data Analyst, Data Scientist or Business Analyst** roles where I can work with real data, learn quickly and help teams make better decisions.
 
 ---
 
 ### 📫 Let's Connect
 
-- 💼 [LinkedIn – Amee Ghai](https://www.linkedin.com/in/ameeghaiqc/)  
-- 📧 Email: b23ph1003@iitj.ac.in | ameeghai8@gmail.com 
-
-
----
-
-### ✨ Quote Wall
-
-> 🌀 *"Quantum: the world of maybes and what-ifs."* — *Amee Ghai*  
-> 🧠 *"Those who are not shocked when they first come across quantum theory cannot possibly have understood it."* — *Niels Bohr*
-
----
-
-
-
-
+- 💼 [LinkedIn – Amee Ghai](https://www.linkedin.com/in/ameeghaiqc/)
+- 📧 ameeghai8@gmail.com
