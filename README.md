@@ -17,7 +17,7 @@
 
 ### 🧠 About Me
 
-Hi! I’m a **3rd-year BS Physics student** at [IIT Jodhpur](https://iitj.ac.in/), specializing in **Quantum Technologies**.  
+Hi! I’m a **4rd-year BS Physics student** at [IIT Jodhpur](https://iitj.ac.in/), specializing in **Quantum Technologies**.  
 My academic journey is deeply focused on **quantum computing**, **quantum optics**, and **quantum information theory**.  
 I'm actively expanding my skillset through coursework, research mentorship, and self-driven learning.
 
